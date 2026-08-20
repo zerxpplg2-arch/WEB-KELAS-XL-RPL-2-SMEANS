@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XII RPL 2 SKANDA - Official Class Website</title>
+    
+    <style>
+        /* CSS Reset & Variabel Warna khas RPL Portal */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigasi */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #1e293b;
+            backdrop-filter: blur(8px);
+        }
+
+        .logo h2 {
+            color: #38bdf8;
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.2rem;
+        }
+
+        nav a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 0.8rem;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+            background-color: #0284c7;
+        }
+
+        /* Banner Utama (Hero Section) */
+        .hero {
+            padding: 6rem 5% 4rem;
+            text-align: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            color: #f8fafc;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            color: #38bdf8;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0284c7;
+            color: white;
+            padding: 0.8rem 1.8rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0369a1;
+            transform: translateY(-2px);
+        }
+
+        /* Section Layout */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            color: #38bdf8;
+        }
+
+        /* Grid Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #f8fafc;
+            margin-bottom: 0.8rem;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+        }
+
+        /* Tabel Styling */
+        .table-container {
+            background: #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #334155;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 1rem 1.2rem;
+        }
+
+        th {
+            background-color: #0284c7;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #0f172a;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #020617;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+        }
+
+        footer b {
+            color: #38bdf8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Header & Navigation -->
+    <header id="home">
+        <div class="logo">
+            <h2>RPL2 SKANDA</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#modul">Modul</a></li>
+                <li><a href="#tugas">Tugas Rumah</a></li>
+                <li><a href="#jadwal">Jadwal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <h1>Welcome To RPL 2 SMEANS</h1>
+        <p>Class To Customize & Develop Software</p>
+        <a href="#tugas" class="btn">Lihat Tugas & Informasi</a>
+    </section>
+
+    <!-- 3. Section About / Struktur Kelas -->
+    <section id="about" class="container">
+        <div class="section-title">
+            <h2>About Class</h2>
+            <p>Pengurus dan Struktur Organisasi Kelas XI RPL 2</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Keuangan Kas</h3>
+                <p>Pengelolaan kas kelas secara transparan untuk kebutuhan kegiatan siswa.</p>
+                <b>Bendahara: AHMAD</b>
+            </div>
+            <div class="card">
+                <h3>Absensi & Catatan</h3>
+                <p>Rekapitulasi kehadiran harian serta perizinan kelas secara berkala.</p>
+                <b>Sekretaris: NASWA</b>
+            </div>
+            <div class="card">
+                <h3>Ketua Kelas</h3>
+                <p>Koordinator utama komunikasi antara siswa, guru pengajar, dan wali kelas.</p>
+                <b>Ketua: ILYAS</b>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Section Modul Pembelajaran -->
+    <section id="modul" class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>Modul Kurikulum</h2>
+            <p>Materi acuan belajar koding dan teori perangkat lunak</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Pemrograman Web</h3>
+                <p>Panduan dasar HTML, CSS layouting, dan pembuatan skrip interaktif.</p>
+                <a href="https://www.w3schools.com/html/" target="_blank" class="btn">Pelajari Modul</a>
+            </div>
+            <div class="card">
+                <h3>Basis Data</h3>
+                <p>Materi perancangan tabel relasional, SQL query, dan pengelolaan database.</p>
+                <a href="https://www.w3schools.com/sql/" target="_blank" class="btn">Pelajari Modul</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Section Tugas Rumah -->
+    <section id="tugas" class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>Tugas Rumah (PR)</h2>
+            <p>Daftar penugasan aktif dan tautan pengumpulan</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Tugas Web Portal Kelas</h3>
+                <p>Membuat halaman web portal kelas sederhana menggunakan HTML & CSS.</p>
+                <a href="https://forms.google.com" target="_blank" class="btn" style="background-color: #16a34a;">Kumpulkan PR</a>
+            </div>
+            <div class="card">
+                <h3>Desain Skema ERD</h3>
+                <p>Membuat perancangan database toko online dan normalisasi tabel.</p>
+                <a href="https://forms.google.com" target="_blank" class="btn" style="background-color: #16a34a;">Kumpulkan PR</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Section Jadwal Pelajaran -->
+    <section id="jadwal" class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>Jadwal Pelajaran</h2>
+            <p>Jadwal mata pelajaran mingguan XII RPL 2</p>
+        </div>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hari</th>
+                        <th>Waktu</th>
+                        <th>Mata Pelajaran</th>
+                        <th>Ruangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><b>Senin</b></td>
+                        <td>07:00 - 15:15</td>
+                        <td>Desain Grafis & Kosentrasi Keahlian RPL</td>
+                        <td>Lab RPL 1</td>
+                    </tr>
+                     <tr>
+                        <td><b>Selasa</b></td>
+                        <td>07:00 - 15:15</td>
+                        <td>Pemrograman Web & Perangkat Bergerak</td>
+                        <td>Lab RPL 1</td>
+                    </tr>
+                    <tr>
+                        <td><b>Rabu</b></td>
+                        <td>07:00 - 15:15</td>
+                        <td>Basis Data (Database)</td>
+                        <td>Lab RPL 2</td>
+                    </tr>
+                     <tr>
+                        <td><b>Kamis</b></td>
+                        <td>07:00 - 15:15</td>
+                        <td>Pemrograman Web & Perangkat Bergerak</td>
+                        <td>Lab RPL 1</td>
+                    </tr>
+                    <tr>
+                        <td><b>Jumat</b></td>
+                        <td>07:00 - 14:00</td>
+                        <td>Pemrograman Berbasis Objek (PBO)</td>
+                        <td>Lab RPL 1</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer>
+        <p>Copyright &copy; 2026 | Created by <b> CECE KOKO KEKE CICI</b></p>
+    </footer>
+
+</body>
+</html>
